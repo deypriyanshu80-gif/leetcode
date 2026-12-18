@@ -29,8 +29,8 @@ class Solution {
         {
             total+=((long)x+hours-1)/hours;
         }
-        if(total>h)
-        return false;
+        if(total<=h)
         return true;
+        return false;
     }
 }
