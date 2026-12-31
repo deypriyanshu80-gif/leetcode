@@ -9,9 +9,7 @@ class Solution {
         if(target<0)
         return -1;
         if(target==0)
-        {
-            return nums.length;
-        }
+        return nums.length;
         int left=0;
         int curr=0;
         int ans=-1;
@@ -22,13 +20,12 @@ class Solution {
             {
                 curr-=nums[left];
                 left++;
-            }
+            }         
             if(curr==target)
             {
-                ans=Math.max(ans,r-left+1);
+                ans=Math.max(ans,(r-left+1));
             }
-           
         }
-         return ans==-1?-1:nums.length-ans;
+        return ans==-1?-1:nums.length-ans;
     }
 }
